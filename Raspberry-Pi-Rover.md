@@ -1,4 +1,4 @@
-Welcome to the grendel wiki!
+First install camera software
 
 
 **Motion software**
